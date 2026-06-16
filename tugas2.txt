@@ -1,0 +1,14 @@
+Homework
+● Buatlah Test Case pada website https://belajar-bareng.onrender.com/ (Scope Login dan Add
+Users).
+● Temukan bug-bug pada website diatas, kemudian buatlah bug reportnya.
+● Buatlah Test Planning dengan scope Login dan Add Users.
+● Tuliskan link Test Plan, Test Case dan Bug Report ke dalam file PDF.
+TEST PLAN :
+https://docs.google.com/document/d/1FIhSu4qLfAh0klTTfZc3lMtM7tHNm4tzYXaaDNIYKcg/edit
+?usp=sharing
+TEST CASE :
+https://docs.google.com/spreadsheets/d/1hLTsPGr-2JxB-
+gmKppEUIY2m6XnQqXP9ZhcTPjy0FXI/edit?usp=sharing
+EVIDENCE & BUG REPORT :
+https://docs.google.com/document/d/1droU8cdIYS9hwSUhgF_MkiVlGmrLvW8lHIujxqu3Ins/edi
