@@ -1,0 +1,17 @@
+API POST DATA BANK
+
+curl --location 'https://api.iluma.ai/v1.1/identity/bank_account_data_requests' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: Basic aWx1bWFfZGV2ZWxvcG1lbnRfRlg0ZjBNNXN4RGdrNXFGeVpuazYwWmVuZ0FmQTlvMzF4M2VjZDI5dmloamM0Vmh5SjhGY2xaaEhqanc6' \
+--data '{
+    "bank_account_number": "82931001",
+    "bank_code": "BCA",
+    "given_name": "test aji skola",
+    "surname": "test aji skola",
+    "reference_id": "testing123-45610"
+}'
+
+API GET DATA BANK
+curl --location 'https://api.iluma.ai/v1.1/identity/bank_account_data_requests/bknv_6a341b6e2471702471a92c6f' \
+--header 'Authorization: Basic aWx1bWFfZGV2ZWxvcG1lbnRfRlg0ZjBNNXN4RGdrNXFGeVpuazYwWmVuZ0FmQTlvMzF4M2VjZDI5dmloamM0Vmh5SjhGY2xaaEhqanc6'
+
